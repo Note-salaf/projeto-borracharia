@@ -2,7 +2,7 @@
 
 Este é um projeto de estudo desenvolvido com base em um template Bootstrap, adaptado para o cenário de uma borracharia. O objetivo foi praticar HTML, CSS, Bootstrap e personalização de templates prontos, simulando um site real para um negócio local.
 
-Demo:
+Demo: https://note-salaf.github.io/projeto-borracharia/
 
 📌 Sobre o Projeto
 
